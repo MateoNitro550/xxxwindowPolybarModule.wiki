@@ -15,6 +15,9 @@ Or even personalize it:
 ![](https://github.com/MateoNitro550/xxxwindow-polybar-module/blob/main/wiki-images/xxxwindow_module_custom.png)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
+INSTALLATION
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 To add the module xxxwindow to the polybar, simply add the following code to the configuration file of the polybar:
 
 [module / xxxwindow]
