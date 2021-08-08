@@ -14,7 +14,7 @@ Or even personalize it:
 
 ![](https://github.com/MateoNitro550/xxxwindow-polybar-module/blob/main/wiki-images/xxxwindow_module_custom.png)
 
----
+-
 INSTALLATION
 --------------------------------------------------------------------------------------------------------------------------------------------
 
