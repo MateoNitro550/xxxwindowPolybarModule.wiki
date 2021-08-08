@@ -10,6 +10,6 @@ It is possible to reduce the name to a much simpler one:
 
 ![](https://github.com/MateoNitro550/xxxwindow-polybar-module/blob/main/wiki_images/xxxwindow_module.png)
 
-Or even personalized:
+Or even personalize it:
 
 ![](https://github.com/MateoNitro550/xxxwindow-polybar-module/blob/main/wiki_images/xxxwindow_module_custom.png)
