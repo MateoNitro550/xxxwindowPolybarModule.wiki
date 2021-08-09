@@ -1,5 +1,9 @@
 Welcome to the xxxwindow-polybar-module wiki!
 
+---
+INFORMATION
+---
+
 xxxwindow module allows customizing the name of the applications shown in the polybar, for example:
 
 Instead of getting:
@@ -16,7 +20,7 @@ Or even personalize it:
 
 ---
 INSTALLATION
--
+---
 To add the module xxxwindow to the polybar, simply add the following code to the configuration file of the polybar:
 
 [module / xxxwindow]
